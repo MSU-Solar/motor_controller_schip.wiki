@@ -33,8 +33,8 @@ graph TD;
     H[Driver/User] --> F;
     A -->|Feedback-human| H;
     
-    click F "https://github.com/MSU-Solar/motor_controller_schip/issues/2" "Related Issue"
-    click I "https://www.st.com/en/development-tools/motor-control-workbench.html" "Motor Control Workbench"
+    click F "https://github.com/MSU-Solar/dcs-cynisca" "REPO"
+    click I "https://github.com/MSU-Solar/motor_controller_schip" "REPO"
 
 ```
 
